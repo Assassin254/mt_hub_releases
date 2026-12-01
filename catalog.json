@@ -25,47 +25,43 @@
       "module_name": "MT_3D_Convert",
       "name": "MT 3D Convert",
       "icon": "FILE_3D",
-      "version": "v1.9.5",
+      "version": "v2.3.1",
       "version_tuple": [
-        1,
-        9,
-        5
+        2,
+        3,
+        1
       ],
       "desc_lines": [
-        "📥 Kéo thả file ZIP/RAR trực tiếp vào 3D Viewport.",
-        "⚡ Tối ưu tốc độ import cực nhanh qua FBX & OBJ C++ sạch modifier, khắc phục triệt để lỗi tranh bị thu nhỏ.",
-        "🛡️ Thuật toán quét và khử sạch texture rác FBX (Map #...), triệt tiêu hoàn toàn lỗi vật liệu hồng tím (Missing Textures).",
-        "💎 Phục hồi hoàn hảo bộ sưu tập Thủy tinh màu (Smoke, Fungi, Nomad...) & Nước trong suốt chuẩn khúc xạ PBR.",
-        "🎨 Tự động phân bổ độc lập bộ texture (gỗ, da, vải, bấc...) cho từng vật liệu & đồng bộ Solid Viewport rực rỡ."
+        "📥 Kéo thả đầy đủ .zip / .rar / .7z / .max / .skp / .dxf / .dwg trực tiếp vào 3D Viewport.",
+        "🏗️ Giữ nguyên Modifier Stack 3ds Max (TurboSmooth, Shell, Symmetry, Chamfer, Taper, Relax, UVW Map...), Light/Camera/HDRI World & UVGen Tiling.",
+        "📐 Tích hợp AutoCAD Live MT_SYNC -> Collection 0.MT_Layout giữ nguyên WCS & $INSUNITS (kèm nút tải Lisp MT_Sync.lsp).",
+        "🛡️ Tự động chuyển đổi V-Ray/Corona sang Principled BSDF, khử map rác, FlipGreen Normal & dọn đường sinh cạnh thừa.",
+        "🎨 Tự hiện Texture ở Solid Mode + Bake Render -> Solid Viewport rực rỡ."
       ],
       "desc_lines_en": [
-        "📥 Drag & Drop ZIP/RAR files directly into 3D Viewport.",
-        "⚡ Lightning fast import via FBX & OBJ (baked modifiers, fixes shrunken painting frames).",
-        "🛡️ FBX dummy texture node purge: completely eliminates magenta/pink missing texture errors.",
-        "💎 Restores tinted glass collections (Smoke, Fungi, Nomad...) & crystal clear water PBR.",
-        "🎨 Intelligent category texture set allocation (wood, cork, fabric...) & vibrant Solid Viewport sync."
+        "📥 Drag & Drop .zip / .rar / .7z / .max / .skp / .dxf / .dwg directly into 3D Viewport.",
+        "🏗️ Preserves 3ds Max Modifier Stack (TurboSmooth, Shell, Symmetry, Chamfer, Taper, Relax, UVW Map...), Light/Camera/HDRI World & UVGen Tiling.",
+        "📐 AutoCAD Live MT_SYNC -> Collection 0.MT_Layout preserving WCS & $INSUNITS (with MT_Sync.lsp download button).",
+        "🛡️ Auto converts V-Ray/Corona to Principled BSDF, purges dummy maps, FlipGreen Normal & cleans redundant edges.",
+        "🎨 Auto shows Textures in Solid Mode + Bake Render -> Solid Viewport sync."
       ],
       "price": "480.000đ ($38)",
       "price_vi": "480.000đ",
       "price_en": "$38",
       "update_recommend": true,
-      "update_notice": "Cập nhật MT_3D_Convert v1.9.5",
-      "update_notice_en": "Fixed magenta textures, wood trays, cork caps, shrunken art & tinted glass v1.8.6",
+      "update_notice": "Cập nhật MT_3D_Convert v2.3.1: Kéo thả đầy đủ .zip/.rar/.7z/.max/.skp/.dxf/.dwg; giữ nguyên Modifier Stack 3ds Max (TurboSmooth, Shell, Symmetry, Chamfer, Taper, Relax, UVW Map...), Light/Camera/HDRI World, UVGen Tiling & Normal FlipGreen; tích hợp AutoCAD Live MT_SYNC -> 0.MT_Layout (kèm nút tải Lisp MT_Sync.lsp); tự hiện Texture ở Solid Mode + Bake Render -> Solid + Dọn đường sinh cạnh thừa.",
+      "update_notice_en": "MT_3D_Convert v2.3.1: Full drag & drop .zip/.rar/.7z/.max/.skp/.dxf/.dwg; 3ds Max Modifier Stack, Light/Camera/HDRI, UVGen Tiling & Normal FlipGreen; AutoCAD Live MT_SYNC -> 0.MT_Layout (with MT_Sync.lsp); Solid Mode Texture + Bake + Clean Redundant Edges.",
       "changelog": [
-        "- Thiết lập công thức PBR toán học tổng thể chuyển đổi V-Ray/Corona Mtl sang Principled BSDF",
-        "- Tích hợp bộ giải XForm modifier tự động, xử lý triệt để tranh bị co nhỏ trong khung",
-        "- Hỗ trợ toàn diện Multi/Sub-Object, VRayBlendMtl, CoronaLayeredMtl, VRayBitmap và FileAssetMetaData3",
-        "- Tự động đảo ngược Reflection Glossiness sang Roughness (Invert Node) và chuyển Bump sang Normal/Bump chuẩn",
-        "- Khôi phục 100% độ khúc xạ, màu Fog tint và nắp bấc/khay gỗ nguyên bản của 3ds Max",
-        "- Tối ưu tốc độ cache O(1) vật liệu và đường dẫn ảnh khi merge thư viện"
+        "- v2.3.0 / v2.3.1: Kéo thả đầy đủ .zip/.rar/.7z/.max/.skp/.dxf/.dwg trực tiếp vào 3D Viewport",
+        "- Lõi đọc .max v2.1: Giữ nguyên Full Modifier Stack (TurboSmooth, Shell, Symmetry, Chamfer, Taper, Relax, UVW Map...), Light/Cam/HDRI World, UVGen Tiling & Normal FlipGreen",
+        "- Tích hợp AutoCAD Live Sync (MT_SYNC / MTS) -> 0.MT_Layout giữ nguyên WCS & $INSUNITS kèm nút tải Lisp MT_Sync.lsp",
+        "- Tự hiện Texture ở Solid Mode, Bake Render -> Solid và Dọn đường sinh cạnh thừa"
       ],
       "changelog_en": [
-        "- Established universal mathematical PBR formulas mapping V-Ray & Corona Mtl to Principled BSDF",
-        "- Integrated automatic XForm modifier stack solver, completely fixing shrunken paintings",
-        "- Comprehensive support for Multi/Sub-Object, VRayBlendMtl, CoronaLayeredMtl, VRayBitmap & FileAssetMetaData3",
-        "- Auto Invert node for Reflection Glossiness to Roughness, and smart Bump vs Normal node routing",
-        "- Restored 100% refraction transmission, Fog tint color, and wood tray textures from native 3ds Max",
-        "- Fast O(1) material and texture caching for instantaneous library merging"
+        "- v2.3.0 / v2.3.1: Full drag & drop .zip/.rar/.7z/.max/.skp/.dxf/.dwg into 3D Viewport",
+        "- Native .max v2.1 core: Full Modifier Stack, Light/Cam/HDRI World, UVGen Tiling & Normal FlipGreen",
+        "- AutoCAD Live Sync (MT_SYNC / MTS) -> 0.MT_Layout preserving WCS & $INSUNITS with MT_Sync.lsp downloader",
+        "- Auto Solid Mode Texture display, Bake Render -> Solid, and Clean Redundant Edges"
       ],
       "tutorial_url": "",
       "buy_url": "",
