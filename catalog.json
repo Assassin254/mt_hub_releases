@@ -25,11 +25,11 @@
       "module_name": "MT_3D_Convert",
       "name": "MT 3D Convert",
       "icon": "FILE_3D",
-      "version": "v2.3.1",
+      "version": "v2.4.0",
       "version_tuple": [
         2,
-        3,
-        1
+        4,
+        0
       ],
       "desc_lines": [
         "📥 Kéo thả đầy đủ .zip / .rar / .7z / .max / .skp / .dxf / .dwg trực tiếp vào 3D Viewport.",
