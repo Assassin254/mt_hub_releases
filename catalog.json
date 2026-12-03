@@ -1,5 +1,5 @@
 {
-  "hub_version": "1.2.7",
+  "hub_version": "1.2.8",
   "hub_download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.0/MT_Hub.zip",
   "hub_update_notice": "MT Studio v1.2.7: Tích hợp hoàn thiện MT Floor Generator (v3.5.1), giải quyết triệt để lỗi trống tab trên máy khác, giao diện Fallback 1-Click thông minh.",
   "hub_update_notice_en": "MT Studio v1.2.6: Seamless MT Floor Generator (v3.5.1) integration, resolves empty tab on other machines, smart 1-Click fallback UI.",
@@ -397,6 +397,49 @@
       "tutorial_url": "",
       "buy_url": "",
       "download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.0/MT_Floor_Generator.zip",
+      "n_panel_tab": "MT Studio",
+      "is_available": true
+    },
+    {
+      "code": "MT_Layer",
+      "module_name": "MT_Layer",
+      "name": "MT Layer",
+      "icon": "OUTLINER_COLLECTION",
+      "version": "v1.0.1",
+      "version_tuple": [
+        1,
+        0,
+        1
+      ],
+      "desc_lines": [
+        "🗂️ Quản lý Collection 2 chiều (Phòng x Hạng mục) trực quan giống Layer CAD/SketchUp (phím tắt Alt+F).",
+        "🔍 Tìm kiếm nhanh Việt - Anh không dấu, tự động hiểu từ đồng nghĩa (trần/ceiling, sàn/floor, tường/wall...).",
+        "⚡ Bật/Tắt/Isolate/Khóa hàng loạt Collection chỉ bằng 1-Click.",
+        "🎨 Tự động tô màu Outliner theo hạng mục & Tạo nhanh bộ Collection phòng chuẩn kiến trúc.",
+        "💾 Lưu & áp dụng Layer Presets theo góc nhìn/hồ sơ bản vẽ cực nhanh."
+      ],
+      "desc_lines_en": [
+        "🗂️ 2D Collection Layer Manager (Room x Category) with instant floating popup (Alt+F).",
+        "🔍 Accent-insensitive Vietnamese & English smart search with architectural synonyms.",
+        "⚡ 1-Click batch Hide, Show, Isolate, and Lock collections.",
+        "🎨 Auto Outliner color tags & 1-Click standard architectural room collection builder.",
+        "💾 Save & apply Layer Visibility Presets per view."
+      ],
+      "price": "200.000đ ($16)",
+      "price_vi": "200.000đ",
+      "price_en": "$16",
+      "update_recommend": true,
+      "update_notice": "Ra mắt MT Layer v1.0.1 - Quản lý Layer Collection 2 chiều (Phòng x Hạng mục) tích hợp MT Studio!",
+      "update_notice_en": "MT Layer v1.0.1 - 2D Smart Outliner & Layer Manager integrated into MT Studio!",
+      "changelog": [
+        "v1.0.1: Tích hợp đầy đủ vào trạm điều hành MT Studio & cổng bản quyền MT_Hub, hỗ trợ TopBar Layer và phím tắt Alt+F."
+      ],
+      "changelog_en": [
+        "v1.0.1: Full MT Studio integration, MT_Hub license gate, TopBar Layer tab & Alt+F popup."
+      ],
+      "tutorial_url": "",
+      "buy_url": "",
+      "download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.0/MT_Layer.zip",
       "n_panel_tab": "MT Studio",
       "is_available": true
     }
