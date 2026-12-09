@@ -405,11 +405,11 @@
       "module_name": "MT_Layer",
       "name": "MT Layer",
       "icon": "OUTLINER_COLLECTION",
-      "version": "v1.0.2",
+      "version": "v1.1.0",
       "version_tuple": [
         1,
-        0,
-        2
+        1,
+        0
       ],
       "desc_lines": [
         "🗂️ Quản lý Collection 2 chiều (Phòng x Hạng mục) trực quan giống Layer CAD/SketchUp (phím tắt Alt+F).",
