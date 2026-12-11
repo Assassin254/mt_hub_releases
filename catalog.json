@@ -405,10 +405,10 @@
       "module_name": "MT_Layer",
       "name": "MT Layer",
       "icon": "OUTLINER_COLLECTION",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "version_tuple": [
         1,
-        2,
+        3,
         0
       ],
       "desc_lines": [
