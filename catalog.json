@@ -451,11 +451,11 @@
       "module_name": "MT_SmartTools",
       "name": "MT Smart Tools",
       "icon": "TOOL_SETTINGS",
-      "version": "v1.6.1",
+      "version": "v1.6.2",
       "version_tuple": [
         1,
         6,
-        1
+        2
       ],
       "desc_lines": [
         "🧊 FFD (2x2x2, 3x3x3, 4x4x4 & FFD Box) chuẩn 3ds Max chỉ bằng 1-Click.",
