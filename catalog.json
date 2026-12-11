@@ -73,11 +73,11 @@
       "module_name": "MT_PBR_Studio",
       "name": "MT_PBR Studio Pro",
       "icon": "MATERIAL",
-      "version": "v3.12.89",
+      "version": "v3.12.90",
       "version_tuple": [
         3,
         12,
-        89
+        90
       ],
       "desc_lines": [
         "⚡ Kho 50 Preset Vật Liệu PBR Đỉnh Cao (10 Họ Vật Liệu Chuẩn Kiến Trúc)",
@@ -109,9 +109,10 @@
       "price_vi": "350.000đ",
       "price_en": "$28",
       "update_recommend": true,
-      "update_notice": "Cập nhật MT_PBR_Studio v3.12.89: Fit UVW Box 3 chiều đồng nhất chuẩn 3ds Max, khóa 3 chiều X=Y=Z & gộp liền họa tiết nhiều đối tượng!",
-      "update_notice_en": "Recommended to update to v3.12.89: Cubic 3ds Max Box Fit, 3-Axis Lock & Multi-Object Seamless UV!",
+      "update_notice": "Cập nhật MT_PBR_Studio v3.12.90: Xoay UV đồng bộ tất cả đối tượng đang chọn & Thêm chế độ Fit Theo Đối Tượng (Khớp Mối Nối) chống cắt texture!",
+      "update_notice_en": "Recommended to update to v3.12.90: Multi-object UV rotation & Per-object seam-aligned Fit mode!",
       "changelog": [
+        "v3.12.90: 1) Sửa triệt để nút Xoay UV (90°/-90°/Góc tùy chỉnh) để xoay ĐỒNG BỘ toàn bộ các đối tượng đang chọn (cả Mesh và Curve Sweep) thay vì chỉ xoay mỗi đối tượng active màu vàng sáng; 2) Bổ sung tùy chọn 'Fit Theo Đối Tượng (Khớp Mối Nối)': giữ nguyên cùng 1 size hoa văn (theo khổ tấm lớn nhất) cho tất cả đối tượng nhưng tự động neo gốc UV khớp đúng từng mối nối để không bao giờ bị đường cắt lặp texture ngang giữa tấm.",
         "v3.12.89: 1) Chuẩn hóa Fit Texture theo chuẩn 3ds Max UVW Box hình lập phương 3 chiều đồng nhất theo cạnh dài nhất L_max (không kéo dãn texture trên cạnh mỏng hay mặt bên); 2) Thêm thanh chỉnh To/Nhỏ Chung & Khóa tuyệt đối 3 chiều (X = Y = Z) giữ tâm UV chung chống lệch mạch nối; 3) Gộp nhiều đối tượng thành 1 khối thống nhất khi đổ vật liệu & khi Fit Texture để tự động khớp liền mạch họa tiết giữa các tấm ghép nối.",
         "v3.12.86: Sửa triệt để lỗi sọc vân/1D collapse khi bấm 'Khớp vừa khối (FIT TEXTURE 1:1)' hoặc 'Căn vân dài' trên đối tượng xoay, tranh treo tường; chuẩn hóa hệ vector pháp tuyến World Normal (trục U/V trực giao) phủ kín 100% bề mặt không bị co rút.",
         "v3.12.83: 1) Thêm nút '👁️ Xem Trước Hoa Văn & Bump' (Đen Trắng & Khối Nổi) trực tiếp trên bề mặt kính để căn chỉnh map, UV, độ nổi chìm chuẩn xác tức thì mà không bị chói kính; 2) Bổ sung thanh trượt Tương phản (Contrast) và Bù trừ sáng (Brightness) cho Texture Base; 3) Thêm công cụ 1-Click '⚡ Làm Nổi Bật Vân Texture Base' giúp xử lý triệt để ảnh chụp bị sáng lóa/trắng bợt trên vải, thảm, gỗ, da khi render Cycles/EEVEE.",
@@ -174,7 +175,7 @@
       "pdf_url": "https://assassin254.github.io/mt-studio-docs/Huong_Dan_Su_Dung_MT_PBR_Studio.pdf",
       "pdf_url_en": "https://assassin254.github.io/mt-studio-docs/User_Guide_MT_PBR_Studio_EN.pdf",
       "buy_url": "",
-      "download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.89/MT_PBR_Studio.zip",
+      "download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.90/MT_PBR_Studio.zip",
       "youtube_url": "https://youtu.be/dummy",
       "docs_url": "https://mt-studio.vn",
       "n_panel_tab": "MT_PBR Studio Pro",
