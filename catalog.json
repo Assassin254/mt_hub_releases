@@ -448,10 +448,10 @@
       "module_name": "MT_SmartTools",
       "name": "MT Smart Tools",
       "icon": "TOOL_SETTINGS",
-      "version": "v1.4.0",
+      "version": "v1.5.0",
       "version_tuple": [
         1,
-        4,
+        5,
         0
       ],
       "desc_lines": [
@@ -468,9 +468,10 @@
       "price_vi": "MIỄN PHÍ",
       "price_en": "Free",
       "update_recommend": true,
-      "update_notice": "Ra mắt MT Smart Tools v1.0.0 - Bộ công cụ FFD chuẩn 3ds Max trên thanh nút ngang MT Studio!",
+      "update_notice": "Cập nhật MT_SmartTools v1.5.0: Vẽ Single Vert -> Auto Extrude C++ nguyên bản Blender (0 lag, full Snap C++, chạm điểm đầu tự Merge & Đóng Mặt) + Bo Góc Đỉnh (Xóa Face -> Bevel Đỉnh -> Đóng Mặt / MT_Floor) + Đường Gióng & Đo CAD.",
       "update_notice_en": "MT Smart Tools v1.0.0 - 3ds Max style FFD tools on MT Studio TopBar!",
       "changelog": [
+        "v1.5.0: Chuyển sang cơ chế Vẽ Single Vert -> Auto Extrude native C++ (0 lag, đầy đủ Snap Blender, tự Merge Vertex & Đóng Mặt) + Bo Góc Đỉnh (Xóa Face -> Bevel Đỉnh -> Đóng Mặt / MT_Floor).",
         "v1.0.0: Ra mắt tab Tools trên thanh MT Studio với công cụ FFD 2x2x2, 3x3x3, 4x4x4, FFD Box, Apply/Reset/Hủy 1-Click."
       ],
       "changelog_en": [
