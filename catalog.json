@@ -73,11 +73,11 @@
       "module_name": "MT_PBR_Studio",
       "name": "MT_PBR Studio Pro",
       "icon": "MATERIAL",
-      "version": "v3.12.94",
+      "version": "v3.12.95",
       "version_tuple": [
         3,
         12,
-        94
+        95
       ],
       "desc_lines": [
         "⚡ Kho 50 Preset Vật Liệu PBR Đỉnh Cao (10 Họ Vật Liệu Chuẩn Kiến Trúc)",
@@ -109,9 +109,10 @@
       "price_vi": "350.000đ",
       "price_en": "$28",
       "update_recommend": true,
-      "update_notice": "Cập nhật MT_PBR_Studio v3.12.94: Bút Hút Eyedropper tự động hút trọn bộ biên dạng trải UV, hướng vân, góc xoay & tỉ lệ kích thước thực tế — không cần Fit lại!",
-      "update_notice_en": "Recommended to update to v3.12.94: Eyedropper now copies full world-space UV projection, grain direction, rotation & real-world scale!",
+      "update_notice": "Cập nhật MT_PBR_Studio v3.12.95: Đồng bộ 100% cụm Bút Hút Vật Liệu + Hút Luôn UV & Tỉ Lệ giữa bảng nổi (Alt+V) và bảng N!",
+      "update_notice_en": "Recommended to update to v3.12.95: Synced Eyedropper + UV Transfer controls between Floating Popup (Alt+V) and N-Panel!",
       "changelog": [
+        "v3.12.95: Đồng bộ 100% cụm Bút Hút Vật Liệu (nút Click Viewport + bật/tắt 'Hút Luôn UV & Tỉ Lệ Texture' + ô chọn nhanh đối tượng) giữa bảng nổi (Alt+V) và bảng N-Panel; đồng thời sửa triệt để lỗi lấy tọa độ Viewport khi bấm Hút Vật Liệu trực tiếp từ bảng nổi.",
         "v3.12.94: Nâng cấp toàn diện Bút Hút Vật Liệu (Eyedropper): tự động trích xuất và sao chép trọn bộ biên dạng trải UV 3D (hướng vân, góc xoay 0°/90°/45°, tỉ lệ kích thước thực tế trên cả 3 mặt phẳng X/Y/Z) từ đối tượng nguồn sang 1 hoặc nhiều đối tượng đích (hỗ trợ cả Object Mode, Edit Mode & Curve Sweep), giúp hút phát ăn ngay không cần ngồi Fit lại texture; kèm tùy chọn bật/tắt 'Hút Luôn UV & Tỉ Lệ Texture'.",
         "v3.12.93: Bổ sung tính năng '🌀 Căn Vân Theo Chiều Xoắn / Cong (Flow UV)' tự động uốn vân texture chạy mượt song song theo đúng chiều xoắn ốc cầu thang, vòm cong, dầm cong ở tỉ lệ 1:1 thực tế (hỗ trợ hoàn hảo cả lưới Quad lẫn lưới tam giác import từ SketchUp/3ds Max/CAD).",
         "v3.12.92: Thêm nút 1-Click '✨ Khử Vết Cắt & Căn Liền (Giữ Size)' và nút bật/tắt 'Chống Cắt (Mirror)': tự động bật chế độ lặp đối xứng Mirror Seamless trên tất cả map ảnh và căn gốc UV về (0, 0) khớp hình khối đối tượng mà GIỮ NGUYÊN 100% size texture khi thu nhỏ sau khi Fit.",
@@ -179,7 +180,7 @@
       "pdf_url": "https://assassin254.github.io/mt-studio-docs/Huong_Dan_Su_Dung_MT_PBR_Studio.pdf",
       "pdf_url_en": "https://assassin254.github.io/mt-studio-docs/User_Guide_MT_PBR_Studio_EN.pdf",
       "buy_url": "",
-      "download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.94/MT_PBR_Studio.zip",
+      "download_url": "https://github.com/Assassin254/mt_hub_releases/releases/download/v3.12.95/MT_PBR_Studio.zip",
       "youtube_url": "https://youtu.be/dummy",
       "docs_url": "https://mt-studio.vn",
       "n_panel_tab": "MT_PBR Studio Pro",
