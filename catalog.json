@@ -25,11 +25,11 @@
       "module_name": "MT_3D_Convert",
       "name": "MT 3D Convert",
       "icon": "FILE_3D",
-      "version": "v2.6.1",
+      "version": "v2.6.2",
       "version_tuple": [
         2,
         6,
-        1
+        2
       ],
       "desc_lines": [
         "📥 Kéo thả đầy đủ .zip / .rar / .7z / .max / .skp / .dxf / .dwg trực tiếp vào 3D Viewport.",
@@ -365,11 +365,11 @@
       "module_name": "MT_Floor_Generator",
       "name": "MT Floor Generator",
       "icon": "MESH_GRID",
-      "version": "v3.6.2",
+      "version": "v3.6.3",
       "version_tuple": [
         3,
         6,
-        2
+        3
       ],
       "desc_lines": [
         "🪵 Tạo sàn gỗ & gạch ốp lát 1-Click bằng Geometry Nodes nhanh gấp 10 lần thủ công.",
