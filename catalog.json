@@ -281,11 +281,11 @@
       "module_name": "MT_Lightmix",
       "name": "MT Lightmix",
       "icon": "LIGHT",
-      "version": "v1.0.62",
+      "version": "v1.0.63",
       "version_tuple": [
         1,
         0,
-        62
+        63
       ],
       "desc_lines": [
         "💡 Đặt đèn LED, âm trần, đèn cửa sổ nhanh chóng",
