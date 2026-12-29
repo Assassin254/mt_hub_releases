@@ -193,11 +193,11 @@
       "module_name": "MT_SmartGroup",
       "name": "MT SmartGroup",
       "icon": "GROUP",
-      "version": "v1.7.4",
+      "version": "v1.7.5",
       "version_tuple": [
         1,
         7,
-        4
+        5
       ],
       "desc_lines": [
         "📦 Gom nhóm toàn bộ object như 3ds Max / SketchUp",
@@ -213,9 +213,10 @@
       "price_vi": "390.000đ",
       "price_en": "$31",
       "update_recommend": true,
-      "update_notice": "v1.6.2: Sửa triệt để lỗi văng khối khi bắt đáy/thả rơi Z (triệt tiêu 100% biến dạng ma trận kép Double Transform); Khắc phục lỗi Empty đáy bay xa/âm dưới sàn bằng thuật toán trích xuất Pure Yaw và chuẩn hóa cao độ Z thế giới; Bảo toàn 100% vị trí các vật thể con khi đổi Origin hoặc gán Parent vào Empty mới.",
-      "update_notice_en": "v1.6.2: Completely eliminated double transform / separated objects on bottom snap & Z drop; Fixed Empty positioning below floor via Pure Yaw extraction and exact world Z clamping; 100% preserved child coordinates on origin changes and new parent empties.",
+      "update_notice": "v1.7.5: Sửa triệt để các lỗi Python Traceback khi Gom Nhóm / Đóng-Mở Group / Component / Refedit TAB trên Blender 5.3 (lỗi Collection ẩn ngoài View Layer, đối tượng ẩn con, mặt phẳng Scale=0 không nghịch đảo ma trận, bấm lệnh từ Edit Mode, và lỗi NodesModifier IDProperties trên Blender 5.3).",
+      "update_notice_en": "v1.7.5: Fixed Group/Component/Refedit TAB Python tracebacks on Blender 5.3 (excluded collections, hidden children, zero-scale matrices, Edit Mode triggers, and Blender 5.3 NodesModifier IDProperties).",
       "changelog": [
+        "v1.7.5: Sửa triệt để lỗi Python Traceback khi thao tác Group/Component/Refedit trên Blender 5.3: 1) Tự động chọn Collection đang hiển thị trong View Layer khi tạo Empty Group/Component (chống lỗi 'can't be selected because it is not in View Layer'); 2) Chọn/bỏ chọn an toàn khi có vật thể con đang ẩn hoặc đang ở Edit Mode; 3) Chuyển toàn bộ ma trận sang inverted_safe() chống lỗi trên mặt phẳng Scale=0; 4) Nâng cấp Hút & Link Modifier tương thích hoàn toàn Geometry Nodes Blender 5.3.",
         "v1.6.2: 1) Triệt tiêu 100% lỗi văng khối (Double Transform): Thuật toán lọc các đối tượng bậc cao nhất (Top Movers) đảm bảo vật thể con cháu không bị biến dạng dịch chuyển 2 lần khi Thả rơi Z hoặc Áp mặt đáy vào Cursor; 2) Sửa lỗi Empty đáy bay xa hoặc rơi âm sâu dưới sàn: Thuật toán OBB trích xuất góc Pure Yaw loại trừ góc nghiêng pitch/roll và chốt cứng cao độ Z thế giới thực tế (0mm sai số); 3) Bảo toàn vị trí con tuyệt đối: Đổi Origin hoặc tạo Parent vào Empty mới giữ nguyên 100% tọa độ thế giới của mọi chi tiết con.",
         "v1.6.1: 1) Sửa triệt để lỗi chọn Group: Khi gom nhóm hoặc click bất kỳ chi tiết con nào trong Viewport, toàn bộ nhóm được chọn và làm nổi bật lập tức, Empty đại diện làm tâm pivot, di chuyển/xoay mượt mà 120 FPS; 2) Đại tu toàn diện Hệ thống Component theo kiến trúc Linked Hierarchy trực tiếp: Loại bỏ hoàn toàn Collection Instance và Collection ẩn (nguyên nhân gây bay lệch tọa độ), sửa chi tiết ngay tại chỗ trong Viewport, tự động đồng bộ biến đổi sang các bản sao chị em khi Đóng Component, hỗ trợ Rã Component (Explode) giữ nguyên 100% vị trí.",
         "v1.6.0: 1) Khắc phục triệt để hiện tượng giật lag khi đóng Group: Tối ưu hóa timer ngầm (0% CPU khi không đổi chọn), chỉ chọn duy nhất Empty Group gốc thay vì quét chọn hàng chục đối tượng con, triệt tiêu 100% vẽ quan hệ nặng nề; 2) Đại tu toàn diện Tạo/Gỡ Parent: Bảo toàn 100% ma trận vị trí (C engine Keep Transform), bổ sung nút '🎯 Tạo Parent Vào Empty Mới' tính toán tâm đáy OBB chuẩn xác không bay lệch vật thể; 3) Tích hợp Hệ Thống Component Liên Kết Chuẩn SketchUp: Tạo Component thông minh, nhân bản Alt+D đồng bộ thời gian thực khi di chuyển hoặc sửa hình học, hỗ trợ Mở/Đóng sửa tại chỗ và Tách độc lập (Make Unique).",
