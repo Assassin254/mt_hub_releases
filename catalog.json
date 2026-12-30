@@ -239,11 +239,11 @@
       "module_name": "MT_Camera",
       "name": "MT Camera",
       "icon": "CAMERA_DATA",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "version_tuple": [
         1,
         5,
-        1
+        2
       ],
       "desc_lines": [
         "🎥 Quản lý toàn bộ camera trong Scene nhanh chóng",
